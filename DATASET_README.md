@@ -98,10 +98,7 @@ All scripts that build and analyse this dataset are included in the project fold
 
 Every numerical result reported in the paper's Section 4 comes from running `analyze.py` on this exact CSV, with `random_state = 42`.
 
-## 6. Licensing and citation
+## 6. Licensing
 
 This CSV is a derivative analytical product built from publicly available ESPNcricinfo scorecards. The same underlying match data is published by Cricsheet under the **Open Data Commons Attribution License v1.0**.
 
-**Suggested citation:**
-
-> Shaik, S. F. (2025). *CricAnalytica: A Feature Engineering and Win Prediction Framework for International Cricket.* B.Tech Major Project, Department of Computer Science and Engineering. Dataset derived from ESPNcricinfo ICC Men's Cricket World Cup 2023 scorecards; cross-referenceable with Cricsheet (https://cricsheet.org, ODC-BY 1.0).
