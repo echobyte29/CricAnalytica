@@ -1,0 +1,97 @@
+match_id,date,venue,day_night,stage,innings_number,batting_team,bowling_team,batted_first,home_advantage,runs,wickets,overs_played,balls_faced,target,run_rate,required_run_rate,balls_remaining,wickets_in_hand,pressure_index,momentum_index,fours,sixes,dot_balls,boundary_percentage,dot_ball_percentage,consistency_score,margin_type,margin_value,dls_applied,winner,outcome_won
+CWC2023_M01,2023-10-05,Ahmedabad,1,group,1,England,New Zealand,1,0,282,9,50.0,300,,5.64,,0,1,,5.64,25,8,133,51.91,44.18,1.523,wickets,9,0,New Zealand,0
+CWC2023_M01,2023-10-05,Ahmedabad,1,group,2,New Zealand,England,0,0,283,1,36.2,218,283,7.818,5.66,82,9,4.34,2.158,26,7,124,50.07,57.08,1.185,wickets,9,0,New Zealand,1
+CWC2023_M02,2023-10-06,Hyderabad,1,group,1,Pakistan,Netherlands,1,0,286,10,49.0,294,,5.837,,6,0,,5.837,29,6,103,53.83,34.9,1.022,runs,81,0,Pakistan,1
+CWC2023_M02,2023-10-06,Hyderabad,1,group,2,Netherlands,Pakistan,0,0,205,10,41.0,246,287,5.0,5.74,54,0,42.6,-0.74,16,5,90,44.3,36.79,1.166,runs,81,0,Pakistan,0
+CWC2023_M03,2023-10-07,Dharamsala,0,group,1,Afghanistan,Bangladesh,1,0,156,10,37.2,224,,4.194,,76,0,,4.194,15,5,124,56.46,55.51,1.122,wickets,6,0,Bangladesh,0
+CWC2023_M03,2023-10-07,Dharamsala,0,group,2,Bangladesh,Afghanistan,0,0,158,4,34.4,208,157,4.593,3.14,92,6,27.44,1.453,15,3,88,50.14,42.15,1.112,wickets,6,0,Bangladesh,1
+CWC2023_M04,2023-10-07,Delhi,1,group,1,South Africa,Sri Lanka,1,0,428,5,50.0,300,,8.56,,0,5,,8.56,39,9,128,48.74,42.67,0.916,runs,102,0,South Africa,1
+CWC2023_M04,2023-10-07,Delhi,1,group,2,Sri Lanka,South Africa,0,0,326,10,44.5,269,429,7.326,8.58,31,0,14.2,-1.254,25,6,125,42.51,46.64,1.319,runs,102,0,South Africa,0
+CWC2023_M05,2023-10-08,Chennai,1,group,1,Australia,India,1,0,199,10,49.3,297,,4.037,,3,0,,4.037,19,4,117,50.53,39.47,1.402,wickets,6,0,India,0
+CWC2023_M05,2023-10-08,Chennai,1,group,2,India,Australia,0,1,201,4,41.2,248,200,4.879,4.0,52,6,24.0,0.879,21,5,71,54.71,28.75,1.239,wickets,6,0,India,1
+CWC2023_M06,2023-10-09,Hyderabad,1,group,1,New Zealand,Netherlands,1,0,322,7,50.0,300,,6.44,,0,3,,6.44,27,5,123,43.81,40.87,1.229,runs,99,0,New Zealand,1
+CWC2023_M06,2023-10-09,Hyderabad,1,group,2,Netherlands,New Zealand,0,0,223,10,46.3,279,323,4.816,6.46,21,0,35.4,-1.644,19,6,145,51.17,51.9,1.455,runs,99,0,New Zealand,0
+CWC2023_M07,2023-10-10,Dharamsala,0,group,1,England,Bangladesh,1,0,364,9,50.0,300,,7.28,,0,1,,7.28,36,13,150,61.27,50.07,1.177,runs,137,0,England,1
+CWC2023_M07,2023-10-10,Dharamsala,0,group,2,Bangladesh,England,0,0,227,10,48.2,290,365,4.71,7.3,10,0,27.0,-2.59,17,5,150,44.13,51.72,1.623,runs,137,0,England,0
+CWC2023_M08,2023-10-10,Hyderabad,1,group,1,Sri Lanka,Pakistan,1,0,344,9,50.0,300,,6.88,,0,1,,6.88,30,7,104,46.93,34.54,1.246,wickets,6,0,Pakistan,0
+CWC2023_M08,2023-10-10,Hyderabad,1,group,2,Pakistan,Sri Lanka,0,0,345,4,48.2,290,345,7.158,6.9,10,6,12.4,0.258,30,9,116,50.53,39.94,1.096,wickets,6,0,Pakistan,1
+CWC2023_M09,2023-10-11,Delhi,1,group,1,Afghanistan,India,1,0,272,8,50.0,300,,5.44,,0,2,,5.44,21,4,158,40.69,52.73,1.147,wickets,8,0,India,0
+CWC2023_M09,2023-10-11,Delhi,1,group,2,India,Afghanistan,0,1,273,2,35.0,210,273,7.8,5.46,90,8,9.08,2.34,26,6,89,53.07,42.6,1.214,wickets,8,0,India,1
+CWC2023_M10,2023-10-12,Lucknow,1,group,1,South Africa,Australia,1,0,311,7,50.0,300,,6.22,,0,3,,6.22,30,10,88,58.0,29.5,1.415,runs,134,0,South Africa,1
+CWC2023_M10,2023-10-12,Lucknow,1,group,2,Australia,South Africa,0,0,177,10,40.5,245,312,4.37,6.24,55,0,37.6,-1.87,19,6,111,62.41,45.24,0.954,runs,134,0,South Africa,0
+CWC2023_M11,2023-10-13,Chennai,1,group,1,Bangladesh,New Zealand,1,0,245,9,50.0,300,,4.9,,0,1,,4.9,22,5,114,47.7,38.14,1.266,wickets,8,0,New Zealand,0
+CWC2023_M11,2023-10-13,Chennai,1,group,2,New Zealand,Bangladesh,0,0,248,2,42.5,257,246,5.835,4.92,43,8,10.16,0.915,20,5,103,43.41,40.27,1.364,wickets,8,0,New Zealand,1
+CWC2023_M12,2023-10-14,Ahmedabad,1,group,1,Pakistan,India,1,0,191,10,42.5,257,,4.494,,43,0,,4.494,18,6,72,57.12,28.0,0.999,wickets,7,0,India,0
+CWC2023_M12,2023-10-14,Ahmedabad,1,group,2,India,Pakistan,0,1,192,3,30.3,183,192,6.337,3.84,117,7,18.48,2.497,19,4,87,49.71,47.56,1.033,wickets,7,0,India,1
+CWC2023_M13,2023-10-15,Delhi,1,group,1,Afghanistan,England,1,0,284,10,49.5,299,,5.737,,1,0,,5.737,28,9,158,57.94,52.84,1.197,runs,69,0,Afghanistan,1
+CWC2023_M13,2023-10-15,Delhi,1,group,2,England,Afghanistan,0,0,215,10,40.3,243,285,5.335,5.7,57,0,43.0,-0.365,21,7,110,60.73,45.39,1.012,runs,69,0,Afghanistan,0
+CWC2023_M14,2023-10-16,Lucknow,1,group,1,Sri Lanka,Australia,1,0,209,10,43.3,261,,4.827,,39,0,,4.827,18,6,112,50.51,42.92,1.361,wickets,5,0,Australia,0
+CWC2023_M14,2023-10-16,Lucknow,1,group,2,Australia,Sri Lanka,0,0,215,5,35.2,212,210,6.108,4.2,88,5,29.0,1.908,23,5,65,56.05,30.76,1.396,wickets,5,0,Australia,1
+CWC2023_M15,2023-10-17,Dharamsala,0,group,1,Netherlands,South Africa,1,0,245,8,43.0,258,,5.698,,42,2,,5.698,31,9,132,72.0,51.15,1.327,runs,38,0,Netherlands,1
+CWC2023_M15,2023-10-17,Dharamsala,0,group,2,South Africa,Netherlands,0,0,207,10,42.5,257,246,4.871,4.92,43,0,50.8,-0.049,22,8,109,64.43,42.44,1.166,runs,38,0,Netherlands,0
+CWC2023_M16,2023-10-18,Chennai,1,group,1,New Zealand,Afghanistan,1,0,288,6,50.0,300,,5.76,,0,4,,5.76,29,6,164,51.87,54.55,0.856,runs,149,0,New Zealand,1
+CWC2023_M16,2023-10-18,Chennai,1,group,2,Afghanistan,New Zealand,0,0,139,10,34.4,208,289,4.041,5.78,92,0,42.2,-1.739,13,3,95,49.9,45.55,1.586,runs,149,0,New Zealand,0
+CWC2023_M17,2023-10-19,Pune,1,group,1,Bangladesh,India,1,0,256,8,50.0,300,,5.12,,0,2,,5.12,25,7,117,53.94,38.95,1.186,wickets,7,0,India,0
+CWC2023_M17,2023-10-19,Pune,1,group,2,India,Bangladesh,0,1,261,3,41.3,249,257,6.32,5.14,51,7,14.58,1.18,27,7,99,58.27,39.88,1.368,wickets,7,0,India,1
+CWC2023_M18,2023-10-20,Bengaluru,1,group,1,Australia,Pakistan,1,0,367,9,50.0,300,,7.34,,0,1,,7.34,34,11,138,54.53,46.15,1.037,runs,62,0,Australia,1
+CWC2023_M18,2023-10-20,Bengaluru,1,group,2,Pakistan,Australia,0,0,305,10,45.3,273,368,6.733,7.36,27,0,26.4,-0.627,22,5,139,38.6,50.87,1.446,runs,62,0,Australia,0
+CWC2023_M19,2023-10-21,Lucknow,0,group,1,Netherlands,Sri Lanka,1,0,262,10,49.4,298,,5.304,,2,0,,5.304,32,8,142,66.6,47.58,0.992,wickets,5,0,Sri Lanka,0
+CWC2023_M19,2023-10-21,Lucknow,0,group,2,Sri Lanka,Netherlands,0,0,263,5,48.2,290,263,5.456,5.26,10,5,23.7,0.196,23,5,137,47.12,47.3,1.136,wickets,5,0,Sri Lanka,1
+CWC2023_M20,2023-10-21,Wankhede,1,group,1,South Africa,England,1,0,399,7,50.0,300,,7.98,,0,3,,7.98,31,9,125,44.36,41.55,1.185,runs,229,0,South Africa,1
+CWC2023_M20,2023-10-21,Wankhede,1,group,2,England,South Africa,0,0,170,10,22.0,132,400,7.727,8.0,168,0,20.0,-0.273,14,3,70,43.03,53.22,0.983,runs,229,0,South Africa,0
+CWC2023_M21,2023-10-22,Dharamsala,1,group,1,New Zealand,India,1,0,273,10,50.0,300,,5.46,,0,0,,5.46,20,5,105,39.97,35.06,0.915,wickets,4,0,India,0
+CWC2023_M21,2023-10-22,Dharamsala,1,group,2,India,New Zealand,0,1,274,6,48.0,288,274,5.708,5.48,12,4,27.12,0.228,27,6,122,53.0,42.4,1.142,wickets,4,0,India,1
+CWC2023_M22,2023-10-23,Chennai,1,group,1,Pakistan,Afghanistan,1,0,282,7,50.0,300,,5.64,,0,3,,5.64,23,4,136,41.77,45.45,0.842,wickets,8,0,Afghanistan,0
+CWC2023_M22,2023-10-23,Chennai,1,group,2,Afghanistan,Pakistan,0,0,286,2,49.0,294,283,5.837,5.66,6,8,8.68,0.177,22,6,92,44.13,31.22,1.26,wickets,8,0,Afghanistan,1
+CWC2023_M23,2023-10-24,Wankhede,1,group,1,South Africa,Bangladesh,1,0,382,5,50.0,300,,7.64,,0,5,,7.64,28,8,92,42.8,30.78,0.872,runs,149,0,South Africa,1
+CWC2023_M23,2023-10-24,Wankhede,1,group,2,Bangladesh,South Africa,0,0,233,10,46.4,280,383,5.022,7.66,20,0,23.4,-2.638,23,6,127,55.86,45.43,1.336,runs,149,0,South Africa,0
+CWC2023_M24,2023-10-25,Delhi,1,group,1,Australia,Netherlands,1,0,399,8,50.0,300,,7.98,,0,2,,7.98,42,9,124,56.4,41.43,1.11,runs,309,0,Australia,1
+CWC2023_M24,2023-10-25,Delhi,1,group,2,Netherlands,Australia,0,0,90,10,21.0,126,400,4.286,8.0,174,0,20.0,-3.714,10,3,41,62.46,32.28,0.892,runs,309,0,Australia,0
+CWC2023_M25,2023-10-26,Bengaluru,1,group,1,England,Sri Lanka,1,0,156,10,43.1,259,,3.619,,41,0,,3.619,17,4,103,58.82,39.58,0.955,wickets,8,0,Sri Lanka,0
+CWC2023_M25,2023-10-26,Bengaluru,1,group,2,Sri Lanka,England,0,0,160,2,25.4,154,157,6.299,3.14,146,8,13.72,3.159,15,4,64,51.62,41.85,1.112,wickets,8,0,Sri Lanka,1
+CWC2023_M26,2023-10-27,Chennai,1,group,1,Pakistan,South Africa,1,0,270,10,46.3,279,,5.832,,21,0,,5.832,26,5,118,49.16,42.2,0.905,wickets,1,0,South Africa,0
+CWC2023_M26,2023-10-27,Chennai,1,group,2,South Africa,Pakistan,0,0,271,9,47.2,284,271,5.742,5.42,16,1,41.22,0.322,28,5,123,52.77,43.16,1.0,wickets,1,0,South Africa,1
+CWC2023_M27,2023-10-28,Dharamsala,0,group,1,Australia,New Zealand,1,0,388,10,49.2,296,,7.886,,4,0,,7.886,36,8,150,48.8,50.71,1.386,runs,5,0,Australia,1
+CWC2023_M27,2023-10-28,Dharamsala,0,group,2,New Zealand,Australia,0,0,383,9,50.0,300,389,7.66,7.78,0,1,19.98,-0.12,25,6,128,35.83,42.66,1.001,runs,5,0,Australia,0
+CWC2023_M28,2023-10-28,Kolkata,1,group,1,Netherlands,Bangladesh,1,0,229,10,46.3,279,,4.946,,21,0,,4.946,22,7,146,55.72,52.5,1.319,runs,87,0,Netherlands,1
+CWC2023_M28,2023-10-28,Kolkata,1,group,2,Bangladesh,Netherlands,0,0,142,10,42.2,254,230,3.365,4.6,46,0,54.0,-1.235,12,3,71,48.41,28.0,1.074,runs,87,0,Netherlands,0
+CWC2023_M29,2023-10-29,Lucknow,1,group,1,India,England,1,1,229,9,50.0,300,,4.58,,0,1,,4.58,19,4,125,42.83,41.77,1.247,runs,100,0,India,1
+CWC2023_M29,2023-10-29,Lucknow,1,group,2,England,India,0,0,129,10,34.5,209,230,3.739,4.6,91,0,54.0,-0.861,11,3,78,47.9,37.35,1.023,runs,100,0,India,0
+CWC2023_M30,2023-10-30,Pune,1,group,1,Sri Lanka,Afghanistan,1,0,241,10,49.3,297,,4.888,,3,0,,4.888,29,8,98,68.94,33.11,1.254,wickets,7,0,Afghanistan,0
+CWC2023_M30,2023-10-30,Pune,1,group,2,Afghanistan,Sri Lanka,0,0,242,3,45.2,272,242,5.354,4.84,28,7,15.48,0.514,25,9,85,64.36,31.32,1.352,wickets,7,0,Afghanistan,1
+CWC2023_M31,2023-10-31,Kolkata,1,group,1,Bangladesh,Pakistan,1,0,204,10,45.1,271,,4.523,,29,0,,4.523,18,4,147,45.93,54.32,0.898,wickets,7,0,Pakistan,0
+CWC2023_M31,2023-10-31,Kolkata,1,group,2,Pakistan,Bangladesh,0,0,205,3,32.3,195,205,6.347,4.1,105,7,17.7,2.247,20,5,67,53.33,34.16,1.273,wickets,7,0,Pakistan,1
+CWC2023_M32,2023-11-01,Pune,1,group,1,South Africa,New Zealand,1,0,357,4,50.0,300,,7.14,,0,6,,7.14,46,10,155,69.48,51.82,0.992,runs,190,0,South Africa,1
+CWC2023_M32,2023-11-01,Pune,1,group,2,New Zealand,South Africa,0,0,167,10,35.3,213,358,4.731,7.16,87,0,28.4,-2.429,12,3,76,40.2,35.91,1.295,runs,190,0,South Africa,0
+CWC2023_M33,2023-11-02,Wankhede,1,group,1,India,Sri Lanka,1,1,357,8,50.0,300,,7.14,,0,2,,7.14,37,11,120,60.32,40.05,1.327,runs,302,0,India,1
+CWC2023_M33,2023-11-02,Wankhede,1,group,2,Sri Lanka,India,0,0,55,10,19.4,118,358,2.835,7.16,182,0,28.4,-4.325,4,1,50,35.54,42.53,1.129,runs,302,0,India,0
+CWC2023_M34,2023-11-03,Lucknow,1,group,1,Netherlands,Afghanistan,1,0,179,10,46.3,279,,3.866,,21,0,,3.866,15,4,139,45.87,49.77,1.443,wickets,7,0,Afghanistan,0
+CWC2023_M34,2023-11-03,Lucknow,1,group,2,Afghanistan,Netherlands,0,0,181,3,31.3,189,180,5.783,3.6,111,7,19.2,2.183,15,5,74,49.35,39.06,1.366,wickets,7,0,Afghanistan,1
+CWC2023_M35,2023-11-04,Bengaluru,0,group,1,New Zealand,Pakistan,1,0,401,6,50.0,300,,8.02,,0,4,,8.02,26,9,111,39.18,36.93,1.128,runs,21,1,Pakistan,0
+CWC2023_M35,2023-11-04,Bengaluru,0,group,2,Pakistan,New Zealand,0,0,200,1,25.3,153,180,7.905,3.6,147,9,6.4,4.305,19,5,62,53.12,40.27,1.296,runs,21,1,Pakistan,1
+CWC2023_M36,2023-11-04,Ahmedabad,1,group,1,Australia,England,1,0,286,10,49.4,298,,5.789,,2,0,,5.789,23,5,108,42.46,36.13,1.277,runs,33,0,Australia,1
+CWC2023_M36,2023-11-04,Ahmedabad,1,group,2,England,Australia,0,0,253,10,48.1,289,287,5.26,5.74,11,0,42.6,-0.48,19,4,111,40.84,38.49,1.319,runs,33,0,Australia,0
+CWC2023_M37,2023-11-05,Kolkata,1,group,1,India,South Africa,1,1,326,5,50.0,300,,6.52,,0,5,,6.52,36,10,145,61.91,48.47,1.41,runs,243,0,India,1
+CWC2023_M37,2023-11-05,Kolkata,1,group,2,South Africa,India,0,0,83,10,27.1,163,327,3.063,6.54,137,0,34.6,-3.477,7,2,77,48.87,47.52,0.956,runs,243,0,India,0
+CWC2023_M38,2023-11-06,Delhi,1,group,1,Sri Lanka,Bangladesh,1,0,279,10,49.3,297,,5.659,,3,0,,5.659,28,7,172,55.38,58.0,1.143,wickets,3,0,Bangladesh,0
+CWC2023_M38,2023-11-06,Delhi,1,group,2,Bangladesh,Sri Lanka,0,0,282,7,41.1,247,280,6.861,5.6,53,3,30.8,1.261,28,9,122,59.42,49.22,1.192,wickets,3,0,Bangladesh,1
+CWC2023_M39,2023-11-07,Wankhede,1,group,1,Afghanistan,Australia,1,0,291,5,50.0,300,,5.82,,0,5,,5.82,28,7,120,54.02,39.91,1.17,wickets,3,0,Australia,0
+CWC2023_M39,2023-11-07,Wankhede,1,group,2,Australia,Afghanistan,0,0,293,7,46.5,281,292,6.301,5.84,19,3,29.12,0.461,28,8,122,54.85,43.32,1.318,wickets,3,0,Australia,1
+CWC2023_M40,2023-11-08,Pune,1,group,1,England,Netherlands,1,0,339,9,50.0,300,,6.78,,0,1,,6.78,36,11,125,62.91,41.63,1.188,runs,160,0,England,1
+CWC2023_M40,2023-11-08,Pune,1,group,2,Netherlands,England,0,0,179,10,37.2,224,340,4.812,6.8,76,0,32.0,-1.988,15,4,68,44.86,30.37,1.419,runs,160,0,England,0
+CWC2023_M41,2023-11-09,Bengaluru,1,group,1,Sri Lanka,New Zealand,1,0,171,10,46.4,280,,3.685,,20,0,,3.685,19,4,155,57.21,55.43,1.144,wickets,5,0,New Zealand,0
+CWC2023_M41,2023-11-09,Bengaluru,1,group,2,New Zealand,Sri Lanka,0,0,172,5,23.2,140,172,7.414,3.44,160,5,32.8,3.974,18,5,79,59.55,56.46,1.312,wickets,5,0,New Zealand,1
+CWC2023_M42,2023-11-10,Ahmedabad,1,group,1,Afghanistan,South Africa,1,0,244,10,50.0,300,,4.88,,0,0,,4.88,27,5,116,57.38,38.6,0.86,wickets,5,0,South Africa,0
+CWC2023_M42,2023-11-10,Ahmedabad,1,group,2,South Africa,Afghanistan,0,0,247,5,47.3,285,245,5.222,4.9,15,5,25.5,0.322,25,8,113,61.07,39.49,1.345,wickets,5,0,South Africa,1
+CWC2023_M43,2023-11-11,Pune,0,group,1,Bangladesh,Australia,1,0,306,8,50.0,300,,6.12,,0,2,,6.12,27,9,118,53.62,39.4,1.246,wickets,8,0,Australia,0
+CWC2023_M43,2023-11-11,Pune,0,group,2,Australia,Bangladesh,0,0,307,2,44.4,268,307,6.914,6.14,32,8,7.72,0.774,35,10,98,64.66,36.69,1.092,wickets,8,0,Australia,1
+CWC2023_M44,2023-11-11,Kolkata,1,group,1,England,Pakistan,1,0,337,9,50.0,300,,6.74,,0,1,,6.74,26,8,151,45.6,50.38,1.217,runs,93,0,England,1
+CWC2023_M44,2023-11-11,Kolkata,1,group,2,Pakistan,England,0,0,244,10,43.3,261,338,5.635,6.76,39,0,32.4,-1.125,25,5,128,54.19,48.93,0.709,runs,93,0,England,0
+CWC2023_M45,2023-11-12,Bengaluru,1,group,1,India,Netherlands,1,1,410,4,50.0,300,,8.2,,0,6,,8.2,52,14,139,70.36,46.39,0.986,runs,160,0,India,1
+CWC2023_M45,2023-11-12,Bengaluru,1,group,2,Netherlands,India,0,0,250,10,47.5,287,411,5.263,8.22,13,0,17.8,-2.957,26,8,96,62.27,33.36,0.979,runs,160,0,India,0
+CWC2023_M46,2023-11-15,Wankhede,1,semi_final,1,India,New Zealand,1,1,397,4,50.0,300,,7.94,,0,6,,7.94,33,7,118,43.94,39.2,1.185,runs,70,0,India,1
+CWC2023_M46,2023-11-15,Wankhede,1,semi_final,2,New Zealand,India,0,0,327,10,48.5,293,398,6.742,7.96,7,0,20.4,-1.218,27,9,118,50.39,40.27,1.164,runs,70,0,India,0
+CWC2023_M47,2023-11-16,Kolkata,1,semi_final,1,South Africa,Australia,1,0,212,10,49.4,298,,4.291,,2,0,,4.291,19,5,103,49.67,34.72,1.396,wickets,3,0,Australia,0
+CWC2023_M47,2023-11-16,Kolkata,1,semi_final,2,Australia,South Africa,0,0,215,7,47.2,284,213,4.555,4.26,16,3,40.18,0.295,16,4,126,40.5,44.51,1.402,wickets,3,0,Australia,1
+CWC2023_M48,2023-11-19,Ahmedabad,1,final,1,India,Australia,1,1,240,10,50.0,300,,4.8,,0,0,,4.8,27,5,100,57.46,33.39,1.359,wickets,6,0,Australia,0
+CWC2023_M48,2023-11-19,Ahmedabad,1,final,2,Australia,India,0,0,241,4,43.0,258,241,5.605,4.82,42,6,20.72,0.785,24,6,118,55.72,45.61,1.103,wickets,6,0,Australia,1
