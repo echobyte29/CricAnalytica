@@ -7,15 +7,9 @@
 
 > **Major Project Title:** Feature Engineering and Data Transformation Techniques for Cricket Performance Analysis
 > **Base Paper:** A Study on Feature Engineering Methods for Sports Performance Datasets
-> **Theme:** Futuristic Tech — Navy `#0a0f2c` × Royal Blue `#1a56db` × Gold `#f5a623`
 
 ---
 
-## 🌐 Live Demo
-
-🔗 **[https://your-username.github.io/cricanalytica](https://your-username.github.io/cricanalytica)**
-
----
 
 ## 📌 Project Overview
 
@@ -220,20 +214,6 @@ git push -u origin main
 
 ---
 
-## 📸 Screenshots
-
-| Page | Preview |
-|------|---------|
-| 🏠 Home | `assets/screenshots/home.png` |
-| 📡 Live Dashboard | `assets/screenshots/dashboard.png` |
-| 🧹 Data Cleaning | `assets/screenshots/cleaning.png` |
-| 📊 EDA Heatmap | `assets/screenshots/heatmap.png` |
-| 🤖 Win Predictor | `assets/screenshots/predictor.png` |
-
-> *Replace with actual screenshots after deployment*
-
----
-
 ## 📚 References
 
 1. Base Paper: *A Study on Feature Engineering Methods for Sports Performance Datasets*
@@ -245,19 +225,6 @@ git push -u origin main
 
 ---
 
-## 👨‍💻 Author
-
-| Field | Detail |
-|-------|--------|
-| Name | [Your Full Name] |
-| College | [College Name] |
-| Department | [B.Tech Branch] |
-| Roll No. | [XXXXXXXX] |
-| Guide | [Guide Name], [Designation] |
-| Year | 2024–25 |
-
----
-
 ## 📄 License
 
 MIT License — see [LICENSE](LICENSE) for details.
@@ -265,9 +232,5 @@ MIT License — see [LICENSE](LICENSE) for details.
 ---
 
 <div align="center">
-
-**Built with 💙 Royal Blue & a love for cricket analytics**
-
-⭐ If this project helped you — star it on GitHub!
 
 </div>
